@@ -1,0 +1,11 @@
+[project]
+name = "wenshushu"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "base58>=2.1.1",
+    "pycryptodomex>=3.23.0",
+    "requests>=2.32.4",
+]
