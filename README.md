@@ -345,13 +345,20 @@ wenshushu/
 ## 版本更新日志
 
 - **v5.0.6** - 发布到pypi，可直接`pip install wssf`在虚拟环境中使用或者`uv tool install wssf`全局使用
+
+  ​              具体见仓库wssf：[JIANMOP/wssf](https://github.com/JIANMOP/wssf)
+
 - **v5.0.0** - 多用户支持和命令优化
   - 新增命令别名：`u`(upload), `d`(download)
   - 多用户 token 管理系统
   - 增强的登录管理界面
   - 默认匿名登录，按需用户登录
   - 退出确认机制
+
 - **v4.0.0** - 新参数结构，优化用户体验
+
 - **v3.0.0** - 完整整合版本，包含所有功能
+
 - **v2.0.0** - 分离功能版本
+
 - **v1.0.0** - 基础版本
