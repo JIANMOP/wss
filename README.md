@@ -2,9 +2,11 @@
 
 一个功能完整的文叔叔命令行工具，整合了断点续传、多文件下载、目录上传、用户登录、取件码、代理支持等所有功能。
 
-可直接`pip install wssf`使用
 
-或`uv tool install wssf`全局使用
+
+该工具以构建版本wssf并发布到pypi，可直接`pip install wssf`使用，或`uv tool install wssf`全局使用。
+
+wssf地址：[JIANMOP/wssf](https://github.com/JIANMOP/wssf)
 
 ## 环境管理
 
